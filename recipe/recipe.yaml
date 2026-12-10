@@ -1,5 +1,5 @@
 context:
-  version: "0.5.3"
+  version: "0.6.1"
 
 package:
   name: paneru
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/karinushka/paneru/archive/v${{ version }}.tar.gz
-  sha256: ffa53f23244f6eb2d3a9d9df38b877dc95c73ad158d52606f965d8c6c0fead6d
+  sha256: eb4a223ced44aaf5e6daef19337bc4c45c258847b04ef4ee356a18780b018c2f
 
 build:
   number: 0
